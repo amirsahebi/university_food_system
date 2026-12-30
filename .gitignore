@@ -31,6 +31,9 @@ staticfiles/
 
 # Environment and Virtual Environments
 .env
+.env.*
+.env.backup*
+!.env.example
 .venv
 env/
 venv/
